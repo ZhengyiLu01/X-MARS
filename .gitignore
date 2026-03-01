@@ -1,0 +1,17 @@
+# Data and checkpoints (download from Google Drive)
+data/*.mat
+checkpoints/*.pt
+checkpoints/baselines/*.pt
+
+# Evaluation results
+eval_results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/

@@ -1,0 +1,2 @@
+index,subject_name,split,clean_result_path,metal_result_path,metal_phantom_path
+1,subject_001,test,data/cartesian_clean.mat,data/cartesian_metal.mat,data/phantom_cartesian.mat

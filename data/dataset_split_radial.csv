@@ -1,0 +1,2 @@
+index,subject_name,split,clean_result_path,metal_result_path,metal_phantom_path
+1,subject_002,test,data/radial_clean.mat,data/radial_metal.mat,data/phantom_radial.mat
